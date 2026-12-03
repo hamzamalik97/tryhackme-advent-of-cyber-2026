@@ -10,8 +10,9 @@ This repository contains daily walkthroughs, task answers, investigation command
 |---|---|---|---|
 | 01 | Who's Home? | Completed | [Day 1](Day-01-Whos-Home/README.md) |
 | 02 | Key Under the Mat | Completed | [Day 2](Day-02-Key-Under-the-Mat/README.md) |
+| 03 | Gone Phishing | Completed | [Day 3](Day-03-Gone-Phishing/README.md) |
 
-**Progress: 2 / 24 days completed**
+**Progress: 3 / 24 days completed**
 ## Walkthroughs
 
 - [Day 01 – Who's Home?](Day-01-Whos-Home/README.md)
