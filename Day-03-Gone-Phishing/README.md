@@ -1,9 +1,9 @@
 # TryHackMe Advent of Cyber 2026 – Day 3: Gone Phishing
 
-**Room:** Gone Phishing  
-**Focus:** Phishing Detection and Email Security  
-**Status:** Completed  
-**Difficulty:** Beginner  
+**Room:** Gone Phishing
+**Focus:** Phishing Detection and Email Security
+**Status:** Completed
+**Difficulty:** Beginner
 **Estimated Time:** 30 minutes
 
 ## 1. Overview
@@ -170,9 +170,9 @@ A typical investigation involves collecting email evidence, inspecting sender in
 
 ---
 
-**Author:** Hamza Malik  
-**GitHub:** https://github.com/hamzamalik97  
-**Learning Path:** SOC Analyst / Blue Team  
+**Author:** Hamza Malik
+**GitHub:** https://github.com/hamzamalik97
+**Learning Path:** SOC Analyst / Blue Team
 **Event:** TryHackMe Advent of Cyber 2026
 
 *Personal educational notes based on hands-on lab completion. Task descriptions are summarized rather than reproduced verbatim.*
