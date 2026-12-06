@@ -14,8 +14,9 @@ This repository documents completed Advent of Cyber challenges and Sidequests, i
 | 02 | Key Under the Mat | Completed | [Day 2](Day-02-Key-Under-the-Mat/README.md) |
 | 03 | Gone Phishing | Completed | [Day 3](Day-03-Gone-Phishing/README.md) |
 | 04 | /home Alone | Completed | [Day 4](Day-04-Home-Alone/README.md) |
+| 05 | Open House | Completed | [Day 5](Day-05-Open-House/README.md) |
 
-**Daily Progress: 4 / 24 days completed**
+**Daily Progress: 5 / 24 days completed**
 
 ## Sidequests Tracker
 
@@ -31,6 +32,7 @@ This repository documents completed Advent of Cyber challenges and Sidequests, i
 - [Day 02 – Key Under the Mat](Day-02-Key-Under-the-Mat/README.md)
 - [Day 03 – Gone Phishing](Day-03-Gone-Phishing/README.md)
 - [Day 04 – /home Alone](Day-04-Home-Alone/README.md)
+- [Day 05 – Open House](Day-05-Open-House/README.md)
 
 ## Sidequest Walkthroughs
 
