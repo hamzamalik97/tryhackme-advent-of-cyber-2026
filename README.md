@@ -16,8 +16,9 @@ This repository documents completed Advent of Cyber challenges and Sidequests, i
 | 04 | /home Alone | Completed | [Day 4](Day-04-Home-Alone/README.md) |
 | 05 | Open House | Completed | [Day 5](Day-05-Open-House/README.md) |
 | 06 | hLLM Alone | Completed | [Day 6](Day-06-hLLM-Alone/README.md) |
+| 07 | Home (Page) Alone | Completed | [Day 7](Day-07-Home-Page-Alone/README.md) |
 
-**Daily Progress: 6 / 24 days completed**
+**Daily Progress: 7 / 24 days completed**
 
 ## Sidequests Tracker
 
@@ -35,6 +36,7 @@ This repository documents completed Advent of Cyber challenges and Sidequests, i
 - [Day 04 – /home Alone](Day-04-Home-Alone/README.md)
 - [Day 05 – Open House](Day-05-Open-House/README.md)
 - [Day 06 – hLLM Alone](Day-06-hLLM-Alone/README.md)
+- [Day 07 – Home (Page) Alone](Day-07-Home-Page-Alone/README.md)
 
 ## Sidequest Walkthroughs
 
